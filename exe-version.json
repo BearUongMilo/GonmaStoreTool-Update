@@ -1,9 +1,9 @@
 {
-  "version": "1.0.0",
-  "url": "https://github.com/BearUongMilo/GonmaStoreTool-Update/releases/download/v1.0.0/GonmaStoreTool.exe",
-  "sha256": "1e3c6ee3c54e1f253f56c630183bb1d300e1ebb1163762d8ab99eccfeab5a3f1",
-  "size": 64239693,
-  "published_at": "2026-11-28T18:12:52+00:00",
-  "changelog": "Initial release v1.0.0: GonmaStore Reseller Tool with bundled ADB, DPAPI storage, and Ed25519 signed auto-updates.",
-  "signature": "ObMlB0M7HCVkCw0viF36tPJ74qwYx/0JUIeZq/hGdMHX9UMp2XVQuqvS+ALa1OU24KKEcbPYLjHVM+jGJpQ7Bg=="
+  "version": "1.0.1",
+  "url": "https://github.com/BearUongMilo/GonmaStoreTool-Update/releases/download/v1.0.1/GonmaStoreTool.exe",
+  "sha256": "2586570ae11b8db25c887de6ea0b90b74e61852320a9fd920d8db40f9fbcbe5e",
+  "size": 63953447,
+  "published_at": "2026-11-28T18:44:52+00:00",
+  "changelog": "Updated main app logo and Windows icon to soft-rounded GonmaStore style.",
+  "signature": "hqjuipyIjUskBTdXBmGXzZuk+tSQJ+5//GiwlHpuA2p/DKONCq1HEA1sBx64rseTRF/bjOwKRHbPvg8jqOvPCg=="
 }
