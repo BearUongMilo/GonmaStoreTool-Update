@@ -1,9 +1,9 @@
 {
-  "version": "1.0.3",
-  "url": "https://github.com/BearUongMilo/GonmaStoreTool-Update/releases/download/v1.0.3/GonmaStoreTool.exe",
-  "sha256": "bb2d9787ca8d6802423f1a61a9cf3cab70aadab976625147ef6aabdcad65e286",
-  "size": 64090347,
-  "published_at": "2026-11-29T16:26:05+00:00",
-  "changelog": "Ho tro nhap acc Invokers: Titan Legacy (INV-) vao gia lap Android va dien thoai Android root (USB Debugging / Magisk / KernelSU), tu lam moi token va giu nguyen du lieu game.",
-  "signature": "iPPY2AxLpAeyYJ4SvRg4KXfkqY3Djo+DRipBlKkKg2bxcVSX33HIOgpmuRsutIAzGnfVL5+fEgG810DPDxcnCQ=="
+  "version": "1.0.4",
+  "url": "https://github.com/BearUongMilo/GonmaStoreTool-Update/releases/download/v1.0.4/GonmaStoreTool.exe",
+  "sha256": "c9ba67a7eafc41c1935a6bacb7906426a96477386fb92da91833b41d3d0cb2bc",
+  "size": 64107601,
+  "published_at": "2026-11-29T21:41:04+00:00",
+  "changelog": "Seller branding, full Hotmail token line, Admin Key DB delete, silent MuMu 12 auto-root, pre-flight check, parallel multi-emulator discovery, Identify button, and searchable Game & Device dropdowns.",
+  "signature": "hrVN+P3t3rQCyMtnK/a4pn0T24THK90RoEt0kkloUtv1EMbXrSMWujbL+4lYCalKNCeBOddX8gjksdWqpLmYBQ=="
 }
