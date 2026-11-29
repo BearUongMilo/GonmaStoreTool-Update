@@ -1,9 +1,9 @@
 {
-  "version": "1.0.2",
-  "url": "https://github.com/BearUongMilo/GonmaStoreTool-Update/releases/download/v1.0.2/GonmaStoreTool.exe",
-  "sha256": "5c347fe57ea25a7facd668c9369be7fbd144f79229e48cfe7f2b6602ba41ea68",
-  "size": 63954683,
-  "published_at": "2026-11-28T18:50:25+00:00",
-  "changelog": "Fix PyInstaller onefile self-update restart by clearing stale _MEI environment variables and waiting for bootloader exit.",
-  "signature": "2roWftgmLbrZyVPlGcqj7KhuyiJ4xAoTN4jj8syWhfVfytQl5whog/itjgpVhlCbCw9p1QxeLlD2PqOQcYi4CA=="
+  "version": "1.0.3",
+  "url": "https://github.com/BearUongMilo/GonmaStoreTool-Update/releases/download/v1.0.3/GonmaStoreTool.exe",
+  "sha256": "bb2d9787ca8d6802423f1a61a9cf3cab70aadab976625147ef6aabdcad65e286",
+  "size": 64090347,
+  "published_at": "2026-11-29T16:26:05+00:00",
+  "changelog": "Ho tro nhap acc Invokers: Titan Legacy (INV-) vao gia lap Android va dien thoai Android root (USB Debugging / Magisk / KernelSU), tu lam moi token va giu nguyen du lieu game.",
+  "signature": "iPPY2AxLpAeyYJ4SvRg4KXfkqY3Djo+DRipBlKkKg2bxcVSX33HIOgpmuRsutIAzGnfVL5+fEgG810DPDxcnCQ=="
 }
