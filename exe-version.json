@@ -1,9 +1,9 @@
 {
-  "version": "1.0.6",
-  "url": "https://github.com/BearUongMilo/GonmaStoreTool-Update/releases/download/v1.0.6/GonmaStoreTool.exe",
-  "sha256": "353e2f96c01088b78a5a9f2380fcb431bcb9885e81053860335dcb520faf6e58",
-  "size": 64896126,
-  "published_at": "2026-12-01T10:18:37+00:00",
-  "changelog": "Claim History: 1-click Copy Account ID, Admin-only Hide/Show catalog toggle, and direct Delete DB/history actions",
-  "signature": "uZIvKMP+p7UugQV7u8cIKYF7WQBWr7KciivGn/zdg9Vza99E4Rhg1mRQiezQdvMTDDOoqJ3QEgaSZ+HAN3tPCQ=="
+  "version": "1.0.7",
+  "url": "https://github.com/BearUongMilo/GonmaStoreTool-Update/releases/download/v1.0.7/GonmaStoreTool.exe",
+  "sha256": "68e009595fd9c918bf42419dceaabb2f2cc6de9d9a49b7baaf3be54abcc5facd",
+  "size": 64895151,
+  "published_at": "2026-12-01T11:58:40+00:00",
+  "changelog": "Fix Delete DB button in Claim History so it opens the 2-step permanent delete confirmation modal",
+  "signature": "iAmH28GgLTWhOqUBrbf43XeJgO26sFELhn7BVvURxrpM3+ONJQdeU734yMzFWR7yTvlh2ht0NXl+PTND3iixAg=="
 }
