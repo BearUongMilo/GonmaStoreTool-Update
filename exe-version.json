@@ -1,9 +1,9 @@
 {
-  "version": "1.0.7",
-  "url": "https://github.com/BearUongMilo/GonmaStoreTool-Update/releases/download/v1.0.7/GonmaStoreTool.exe",
-  "sha256": "68e009595fd9c918bf42419dceaabb2f2cc6de9d9a49b7baaf3be54abcc5facd",
-  "size": 64895151,
-  "published_at": "2026-12-01T11:58:40+00:00",
-  "changelog": "Fix Delete DB button in Claim History so it opens the 2-step permanent delete confirmation modal",
-  "signature": "iAmH28GgLTWhOqUBrbf43XeJgO26sFELhn7BVvURxrpM3+ONJQdeU734yMzFWR7yTvlh2ht0NXl+PTND3iixAg=="
+  "version": "1.0.8",
+  "url": "https://github.com/BearUongMilo/GonmaStoreTool-Update/releases/download/v1.0.8/GonmaStoreTool.exe",
+  "sha256": "a1b2e78e932051b9b11f85b3db18ec08c12ea3526a7d0ad621b6179ee2620863",
+  "size": 64895177,
+  "published_at": "2026-12-01T17:04:42+00:00",
+  "changelog": "Remove Azur Promilia (JP) catalog; sync with 7 active storefront games",
+  "signature": "zGcS0lLdkorXG8Uwv1ePzVotwEErWoBgBV6ELoW5t7LODcpQf3oy7tHaMh83Dl6OgOss++4/HqLn0TLGRskVCQ=="
 }
