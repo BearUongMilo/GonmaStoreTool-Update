@@ -1,9 +1,9 @@
 {
-  "version": "1.0.5",
-  "url": "https://github.com/BearUongMilo/GonmaStoreTool-Update/releases/download/v1.0.5/GonmaStoreTool.exe",
-  "sha256": "300353e0d686f01ed994178911b722cb0fbcf14c47412e31187fbf632ae7a080",
-  "size": 64892740,
-  "published_at": "2026-12-01T09:58:35+00:00",
-  "changelog": "GonmaStore Tool v1.0.5 — Signed release with refreshed Ed25519 trust anchor",
-  "signature": "bZsmBzcqqS/dvtsOyFiXoplbbj6AdM31C3NWpB6axFyx4JkNttnEnk15Bsdfpf7g2vaH9gRev4iNOPOi8KUeDA=="
+  "version": "1.0.6",
+  "url": "https://github.com/BearUongMilo/GonmaStoreTool-Update/releases/download/v1.0.6/GonmaStoreTool.exe",
+  "sha256": "353e2f96c01088b78a5a9f2380fcb431bcb9885e81053860335dcb520faf6e58",
+  "size": 64896126,
+  "published_at": "2026-12-01T10:18:37+00:00",
+  "changelog": "Claim History: 1-click Copy Account ID, Admin-only Hide/Show catalog toggle, and direct Delete DB/history actions",
+  "signature": "uZIvKMP+p7UugQV7u8cIKYF7WQBWr7KciivGn/zdg9Vza99E4Rhg1mRQiezQdvMTDDOoqJ3QEgaSZ+HAN3tPCQ=="
 }
