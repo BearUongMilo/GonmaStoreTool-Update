@@ -1,9 +1,9 @@
 {
-  "version": "1.0.9",
-  "url": "https://github.com/BearUongMilo/GonmaStoreTool-Update/releases/download/v1.0.9/GonmaStoreTool.exe",
-  "sha256": "788f927d3e266e58e7dcd424ee22a28631934b82583366dca57dc567353f8f8c",
-  "size": 64894226,
-  "published_at": "2026-12-04T00:03:29+00:00",
-  "changelog": "Fix Activity Log height: fixed compact 156px box with internal scroll (zero layout stretch), line wrap guard, and 200-line DOM cap",
-  "signature": "SzC8X4GRneYSPJ60PvCwczUTQDVuMtLJpeKjLju5EQTAdZW3J5ANijW3SUr/Itgf08WlHdtUFO7+6xf6xVTGAg=="
+  "version": "1.0.10",
+  "url": "https://github.com/BearUongMilo/GonmaStoreTool-Update/releases/download/v1.0.10/GonmaStoreTool.exe",
+  "sha256": "1ccdecc85d02a577cfb0ea303f9332d0b404b13a38d5ed8405ceb7099731708b",
+  "size": 65963932,
+  "published_at": "2026-12-04T18:36:45+00:00",
+  "changelog": "Fix Invokers HTTP 455 when refreshing expired sessions: use client 0.63.2047 and shared 0.63.919. Keep valid-token imports unchanged, require verified TLS, and show safe release-update guidance. Already-claimed accounts can be imported again from History without another claim. Verified with 31 desktop tests, 64 web checks, live refresh on the same isolated guest (old release 455, current release 200 plus matching userinfo), and packaged EXE secret audit.",
+  "signature": "w1WPUwsuDRwuVY18O/GHFFbnHWPZ1TH8AfEutJIBWQdpm4JO+u+UNh1TJBiZWyvPZWoyQyyHc8KSefWDQpS4AA=="
 }
