@@ -1,9 +1,9 @@
 {
-  "version": "1.0.10",
-  "url": "https://github.com/BearUongMilo/GonmaStoreTool-Update/releases/download/v1.0.10/GonmaStoreTool.exe",
-  "sha256": "1ccdecc85d02a577cfb0ea303f9332d0b404b13a38d5ed8405ceb7099731708b",
-  "size": 65963932,
-  "published_at": "2026-12-04T18:36:45+00:00",
-  "changelog": "Fix Invokers HTTP 455 when refreshing expired sessions: use client 0.63.2047 and shared 0.63.919. Keep valid-token imports unchanged, require verified TLS, and show safe release-update guidance. Already-claimed accounts can be imported again from History without another claim. Verified with 31 desktop tests, 64 web checks, live refresh on the same isolated guest (old release 455, current release 200 plus matching userinfo), and packaged EXE secret audit.",
-  "signature": "w1WPUwsuDRwuVY18O/GHFFbnHWPZ1TH8AfEutJIBWQdpm4JO+u+UNh1TJBiZWyvPZWoyQyyHc8KSefWDQpS4AA=="
+  "version": "1.0.11",
+  "url": "https://github.com/BearUongMilo/GonmaStoreTool-Update/releases/download/v1.0.11/GonmaStoreTool.exe",
+  "sha256": "50feb6bddc02cf1c836d437769348b6bbd071d2178319e62e78734de02497298",
+  "size": 86884552,
+  "published_at": "2026-12-14T06:52:33+00:00",
+  "changelog": "Add Silver Palace (SP-*) & 1-click Hotmail OTP reader",
+  "signature": "g6Ts3bVzJLlxU8sCIgUU9Wcw+ufvpn5X9yDEAmrK3UHdIZb2UWsOmbqvfMDp4UEM3Ov8zAvVSOb8qhN+RU4cBA=="
 }
