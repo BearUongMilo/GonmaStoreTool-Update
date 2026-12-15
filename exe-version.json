@@ -1,9 +1,9 @@
 {
-  "version": "1.0.11",
-  "url": "https://github.com/BearUongMilo/GonmaStoreTool-Update/releases/download/v1.0.11/GonmaStoreTool.exe",
-  "sha256": "50feb6bddc02cf1c836d437769348b6bbd071d2178319e62e78734de02497298",
-  "size": 86884552,
-  "published_at": "2026-12-14T06:52:33+00:00",
-  "changelog": "Add Silver Palace (SP-*) & 1-click Hotmail OTP reader",
-  "signature": "g6Ts3bVzJLlxU8sCIgUU9Wcw+ufvpn5X9yDEAmrK3UHdIZb2UWsOmbqvfMDp4UEM3Ov8zAvVSOb8qhN+RU4cBA=="
+  "version": "1.0.12",
+  "url": "https://github.com/BearUongMilo/GonmaStoreTool-Update/releases/download/v1.0.12/GonmaStoreTool.exe",
+  "sha256": "78e82edc056be1395785558b974a1b63e9cd10b936a277ff2100a0b8e48a9c1a",
+  "size": 86887843,
+  "published_at": "2026-12-15T18:54:41+00:00",
+  "changelog": "Add Read OTP button in Claim History, support claiming accounts from Trash, and display Auto-Trash status",
+  "signature": "QvCv8krbUH7Nowu3G9cbssXpqLHyw3lOPdeMb1myCiKZcbqQMdAe6tnY+6RqtcTCROh5uSLk0RIaTa/I18qgBg=="
 }
