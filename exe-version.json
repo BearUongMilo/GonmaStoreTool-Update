@@ -1,9 +1,9 @@
 {
-  "version": "1.0.12",
-  "url": "https://github.com/BearUongMilo/GonmaStoreTool-Update/releases/download/v1.0.12/GonmaStoreTool.exe",
-  "sha256": "78e82edc056be1395785558b974a1b63e9cd10b936a277ff2100a0b8e48a9c1a",
-  "size": 86887843,
-  "published_at": "2026-12-15T18:54:41+00:00",
-  "changelog": "Add Read OTP button in Claim History, support claiming accounts from Trash, and display Auto-Trash status",
-  "signature": "QvCv8krbUH7Nowu3G9cbssXpqLHyw3lOPdeMb1myCiKZcbqQMdAe6tnY+6RqtcTCROh5uSLk0RIaTa/I18qgBg=="
+  "version": "1.0.13",
+  "url": "https://github.com/BearUongMilo/GonmaStoreTool-Update/releases/download/v1.0.13/GonmaStoreTool.exe",
+  "sha256": "efc121164340d659ffff358a4d63063203c9af5f07ee805bc11f309914e7de18",
+  "size": 86899287,
+  "published_at": "2026-12-15T19:17:24+00:00",
+  "changelog": "Replace Emulator tab with full Hotmail Inbox reader (including old emails), sync live History status from server, and remove Auto Type button",
+  "signature": "I6yQxyeYnGKibQTCrDRyQw11yUiqm3unLj5EZelsp+i7jMwu7wPuF+is6s9ZJfsv+Nx2lc5exhWRqJ+Rkdq2DQ=="
 }
