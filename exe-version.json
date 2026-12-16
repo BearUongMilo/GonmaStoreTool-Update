@@ -1,9 +1,9 @@
 {
-  "version": "1.0.15",
-  "url": "https://github.com/BearUongMilo/GonmaStoreTool-Update/releases/download/v1.0.15/GonmaStoreTool.exe",
-  "sha256": "6516455ce6eba83730a492eaa09b7af82eaa7c1d11278cba4a5bf3c0ab7b58b0",
-  "size": 86901706,
-  "published_at": "2026-12-15T19:40:32+00:00",
-  "changelog": "Click-to-copy Account ID headers, expandable single-line Hotmail token row, and 4-email inner-scrolling Inbox view",
-  "signature": "kTPuKtyy8DsS1hDFXW62+eykfioefWk8oASEg1A5wRegxbnHsTlN3hEUia6M8X4a4z1r500UrWvHa8TZtEMLDQ=="
+  "version": "1.0.16",
+  "url": "https://github.com/BearUongMilo/GonmaStoreTool-Update/releases/download/v1.0.16/GonmaStoreTool.exe",
+  "sha256": "556e4dcd3fecfd6ebefcda755b169c9cd752809cc80c653b75c726df9095968a",
+  "size": 86907464,
+  "published_at": "2026-12-16T15:05:22+00:00",
+  "changelog": "Auto-retry Gateway connection drops/timeouts, warm HTTP session recycling, and delete-to-Trash recovery.",
+  "signature": "Ef1z/OKVFeSxZMyZIAR+V4sAaDVVQOPZbn6nS87S0i5J3OJjMlR6RobTV48YlKhTnpTeOt8/0vmFM6/Sq783Aw=="
 }
