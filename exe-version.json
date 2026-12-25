@@ -1,9 +1,9 @@
 {
-  "version": "1.0.16",
-  "url": "https://github.com/BearUongMilo/GonmaStoreTool-Update/releases/download/v1.0.16/GonmaStoreTool.exe",
-  "sha256": "556e4dcd3fecfd6ebefcda755b169c9cd752809cc80c653b75c726df9095968a",
-  "size": 86907464,
-  "published_at": "2026-12-16T15:05:22+00:00",
-  "changelog": "Auto-retry Gateway connection drops/timeouts, warm HTTP session recycling, and delete-to-Trash recovery.",
-  "signature": "Ef1z/OKVFeSxZMyZIAR+V4sAaDVVQOPZbn6nS87S0i5J3OJjMlR6RobTV48YlKhTnpTeOt8/0vmFM6/Sq783Aw=="
+  "version": "1.0.17",
+  "url": "https://github.com/BearUongMilo/GonmaStoreTool-Update/releases/download/v1.0.17/GonmaStoreTool.exe",
+  "sha256": "d7a898935dd91cea29fdd85d87835b8cdebed1d48622f12430388d4141d00671",
+  "size": 86975507,
+  "published_at": "2026-12-25T15:13:24+00:00",
+  "changelog": "Add Warp Knights: Tower Offense support (WK code auto-detection + rooted emulator/Android QuickSDK ADB auto-import).",
+  "signature": "pZQeA2kThsrz/G9iWtXLMttW7BAnxaB7yp1mrA/CXHEgIqeEYqfhNoZRshAiX9nUHfamtK8flfW7tcvi3iJ3Bg=="
 }
